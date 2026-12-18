@@ -1,0 +1,5 @@
+4
+pop
+top
+size
+empty

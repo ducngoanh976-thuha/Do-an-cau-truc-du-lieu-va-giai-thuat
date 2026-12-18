@@ -1,0 +1,5 @@
+n=1000 seed=42 type=1
+Selection comparisons=499500 writes=0 sorted=OK
+Insertion comparisons=999 writes=999 sorted=OK
+Bubble comparisons=999 writes=0 sorted=OK
+Quick comparisons=9009 writes=1022 sorted=OK

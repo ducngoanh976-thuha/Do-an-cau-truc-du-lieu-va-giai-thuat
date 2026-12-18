@@ -1,0 +1,10 @@
+SO SANH BON THUAT TOAN SAP XEP
+
+n=10 seed=1 type=0
+Du lieu goc: 834774 944153 341196 192870 211034 839795 567130 486902 298089 146746 
+THUAT TOAN      SO SANH           LAN GHI           KET QUA     TG (ms)
+--------------------------------------------------------------------------------
+Selection       45                14                OK          0.000
+Insertion       37                40                OK          0.000
+Bubble          45                62                OK          0.000
+Quick           35                24                OK          0.000

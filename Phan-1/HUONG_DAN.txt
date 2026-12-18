@@ -1,0 +1,32 @@
+12 BAI C++ - VIET LAI THEO CODE MAU THAP HA NOI
+
+CACH CHAY TREN DEV-C++
+1. Giai nen ZIP.
+2. Mo thu muc src, mo rieng file P1_BaiXX.cpp cua bai can chay.
+3. Sua du lieu trong file intestX.txt tuong ung (vi du Bai04 dung intest4.txt).
+4. Compile & Run (F11). Ket qua duoc in ra man hinh va dong thoi luu vao outtestX.txt.
+   File txt phai nam trong thu muc lam viec cua chuong trinh (thuong la thu muc src).
+   Khong can nhap du lieu vao man hinh console.
+5. Can trinh bien dich ho tro C++11 tro len (co to_string).
+
+DANH SACH
+01 - Thap Ha Noi de quy
+02 - To hop C(n,k) de quy co ghi nho
+03 - Liet ke hoan vi bang quay lui
+04 - Thap Ha Noi khong de quy (ngan xep nhiem vu)
+05 - Selection Sort
+06 - Insertion Sort
+07 - Bubble Sort
+08 - Quick Sort
+09 - So sanh bon thuat toan sap xep
+10 - Ngan xep mang va danh sach lien ket
+11 - Chuyen trung to sang hau to
+12 - Tinh gia tri bieu thuc hau to
+
+LUU Y
+- Moi bai dung file intestX.txt va outtestX.txt theo so bai, khong trung ten.
+- Bai 01 va 04 in trang thai ba coc sau tung lan chuyen nhu code mau. Bai 04 khong in rieng tung thao tac tren ngan xep nhiem vu.
+- Giu gioi han n cua bo bai goc: Bai 01/04 n > 16 chi in tong so buoc; Bai 05-08 n > 20 chi in ket qua. Bai 10 Q > 25 in so phan tu thay vi toan bo stack; Bai 11/12 bieu thuc > 100 ky tu chi in ket qua.
+- Bai 09 in thoi gian chay trong file output; gia tri thay doi tuy may.
+- Thu muc tests_goc chua 93 test goc (output.txt la dinh dang cu). Script kiem_tra.py doi chieu noi dung ket qua voi dinh dang bang moi, khong so sanh tung ky tu.
+- Ket qua kiem tra tren Linux: 12/12 bai bien dich C++11 voi -Wall -Wextra -Werror; 93/93 test goc dat. Chua chay truc tiep tren Dev-C++ Windows.

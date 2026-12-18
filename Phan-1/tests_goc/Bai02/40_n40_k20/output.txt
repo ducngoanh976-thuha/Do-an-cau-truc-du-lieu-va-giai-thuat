@@ -1,0 +1,3 @@
+C(40,20) = 137846528820
+Subproblems computed (memo): 400
+Calls without memo: 275693057639

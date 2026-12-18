@@ -1,0 +1,2 @@
+Du lieu khong hop le!
+Ly do: thang thu 1 (1 -> 100): dau phai thuoc [2, 99]

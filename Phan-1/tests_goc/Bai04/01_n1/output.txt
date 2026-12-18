@@ -1,0 +1,2 @@
+Move disk 1: A -> C
+Total moves: 1

@@ -1,0 +1,5 @@
+n=10 seed=1 type=1
+Selection comparisons=45 writes=0 sorted=OK
+Insertion comparisons=9 writes=9 sorted=OK
+Bubble comparisons=9 writes=0 sorted=OK
+Quick comparisons=31 writes=12 sorted=OK

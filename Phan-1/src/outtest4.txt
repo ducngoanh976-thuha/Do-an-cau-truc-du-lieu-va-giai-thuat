@@ -1,0 +1,14 @@
+TRANG THAI CAC COC THAP HA NOI
+
+LAN       COC A       COC B       COC C       
+----------------------------------------------
+0         3 2 1       Rong        Rong        
+1         3 2         Rong        1           
+2         3           2           1           
+3         3           2 1         Rong        
+4         Rong        2 1         3           
+5         1           2           3           
+6         1           Rong        3 2         
+7         Rong        Rong        3 2 1       
+
+Tong so buoc: 7

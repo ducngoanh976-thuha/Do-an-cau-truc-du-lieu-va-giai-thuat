@@ -1,0 +1,8 @@
+Move disk 1: A -> C
+Move disk 2: A -> B
+Move disk 1: C -> B
+Move disk 3: A -> C
+Move disk 1: B -> A
+Move disk 2: B -> C
+Move disk 1: A -> C
+Total moves: 7
