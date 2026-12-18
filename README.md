@@ -26,14 +26,9 @@ Vì mỗi lần di chuyển như vậy đều tính là một lượt, mình dù
 
 ### Cách chạy phần 2
 
-Mình để [main.cpp](Phan-2/main.cpp) và 10 bộ test trong cùng thư mục [Phan-2](Phan-2/). Nếu máy đã có g++, bạn mở PowerShell ở thư mục này và chạy thử test 1 bằng hai lệnh sau.
+Bạn mở [main.cpp](Phan-2/main.cpp) trong thư mục [Phan-2](Phan-2/) bằng Dev-C++ rồi nhấn **F11**. Nhớ để các file `intest1.txt` đến `intest10.txt` cùng thư mục với `main.cpp`.
 
-```powershell
-g++ -std=c++11 main.cpp -o main.exe
-.\main.exe 1
-```
-
-Để chạy cả 10 test, dùng `.\main.exe` không kèm số phía sau. Chương trình sẽ ghi đè các file từ `outtest1.txt` đến `outtest10.txt`. Test 4 là trường hợp không thể về đích, còn các test 8–10 dùng để kiểm tra dữ liệu đầu vào bị sai.
+Chương trình tự chạy cả 10 test và ghi đè kết quả vào các file từ `outtest1.txt` đến `outtest10.txt`. Test 4 là trường hợp không thể về đích, còn các test 8–10 dùng để kiểm tra dữ liệu đầu vào bị sai.
 
 ## Tải file gốc
 
